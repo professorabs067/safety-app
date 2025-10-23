@@ -1,0 +1,52 @@
+{
+  "name": "safety",
+  "license": "0BSD",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~6.1.2",
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-native-community/datetimepicker": "8.4.4",
+    "@react-native-picker/picker": "2.11.1",
+    "@react-navigation/native": "^7.1.18",
+    "@react-navigation/stack": "^7.4.10",
+    "@supabase/supabase-js": "^2.75.0",
+    "bcrypt": "^6.0.0",
+    "expo": "~54.0.13",
+    "expo-application": "~7.0.7",
+    "expo-device": "~8.0.9",
+    "expo-file-system": "~19.0.17",
+    "expo-image-picker": "~17.0.8",
+    "expo-location": "~19.0.7",
+    "expo-network": "~8.0.7",
+    "expo-notifications": "~0.32.12",
+    "expo-secure-store": "~15.0.7",
+    "expo-status-bar": "~3.0.8",
+    "react": "19.1.0",
+    "react-native": "0.81.4",
+    "react-native-bcrypt": "^2.4.0",
+    "react-native-crypto-js": "^1.0.0",
+    "react-native-device-info": "^14.1.1",
+    "react-native-dotenv": "^3.4.11",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-url-polyfill": "^3.0.0",
+    "react-native-vector-icons": "^10.3.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "@react-native-community/cli": "^20.0.2",
+    "@react-native-community/cli-server-api": "^20.0.2",
+    "@types/node": "^24.9.1",
+    "babel-preset-expo": "^54.0.4",
+    "typescript": "^5.9.3",
+    "util": "^0.12.5"
+  }
+}

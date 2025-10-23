@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "safety",
+    "slug": "safety",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.anonymous.safety"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "64e05883-be05-44de-8d18-c0121d7500e5"
+      }
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
